@@ -1,0 +1,12 @@
+# Virtual Environment & PyCharm
+.venv/
+venv/
+.idea/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Large models and temporary files
+*.pth
+*.pt
+*.zip
